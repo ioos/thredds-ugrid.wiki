@@ -1,0 +1,8 @@
+# Draft agenda for initial meeting (1.5 hours)
+
+* 15 min: Overview of the UGRID spec:  Kyle
+* 10 min: Examples of the UGRID spec in the wild:  Rich
+* 20 min: Overview of CDM netcdf-Java architecture: Sean
+* 15 min: Priorities for year 1
+* 15 min: Work assignments/scheduling/staffing
+* 15 min: Other items
