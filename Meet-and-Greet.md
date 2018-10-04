@@ -1,0 +1,6 @@
+# Draft agenda for pre-IOOS Administrative kick-off meeting (1.5 hours)
+
+* 5 min: Unidata personnel introduction:  Sean
+* 5 min: Axiom personnel introduction:  Rich
+* 10 min: Open questions / clarification needed
+* * We are holding a virtual project kick-off meeting, but had budgeted travel for an in-person meeting. What can those funds be used for?
