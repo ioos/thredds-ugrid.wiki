@@ -1,4 +1,4 @@
-# Draft agenda for initial meeting (1.5 hours)
+# Draft agenda for initial project kick-off meeting (1.5 hours)
 
 * 15 min: Overview of the UGRID spec:  Kyle
 * 10 min: Examples of the UGRID spec in the wild:  Rich
