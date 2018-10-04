@@ -1,6 +1,6 @@
 # Draft agenda for pre-IOOS Administrative kick-off meeting (1.5 hours)
 
-Date: TBD
+Tentative Date: Tuesday, October 9th, 2018
 
 * 5 min: Unidata personnel introduction:  Sean
 * 5 min: Axiom personnel introduction:  Rich
