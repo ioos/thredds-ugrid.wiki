@@ -1,5 +1,7 @@
 # Draft agenda for pre-IOOS Administrative kick-off meeting (1.5 hours)
 
+Date: TBD
+
 * 5 min: Unidata personnel introduction:  Sean
 * 5 min: Axiom personnel introduction:  Rich
 * 10 min: Open questions / clarification needed
