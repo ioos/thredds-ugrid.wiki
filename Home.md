@@ -2,4 +2,4 @@
 
 This two year project seeks to create a unified framework for IOOS model data, extending Unidata’s NetCDF-Java and THREDDS Data Server (TDS) to fully support the unstructured ([UGRID](https://ugrid-conventions.github.io/ugrid-conventions/)) grid models now being widely used in the IOOS community. This will fulfill a need that has existed for more than a decade, and will produce services and tools that have direct, immediate benefit to the operational IOOS Federal Backbone community as well as IOOS Regional Association partners.
 
-This work is sponsored by the FY2018 Coastal and Ocean Modeling Testbed Project, NOAA Federal Funding Opportunity [#NOAA-NOS-IOOS-2018-2005452](https://www.grants.gov/web/grants/search-grants.html?keywords=NOAA-NOS-IOOS-2018-2005452).
+This work is sponsored by the FY2018 Coastal and Ocean Modeling Testbed Project, NOAA Federal Funding Opportunity [#NOAA-NOS-IOOS-2018-2005452](https://www.grants.gov/web/grants/search-grants.html?keywords=NOAA-NOS-IOOS-2018-2005452). The proposal document can be found [here](https://github.com/ioos/thredds-ugrid/blob/master/documents/proposal/2018-0196%20Proposal_Narrative_redacted.pdf).
